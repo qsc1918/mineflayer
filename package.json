@@ -21,20 +21,20 @@
   },
   "license": "MIT",
   "dependencies": {
-    "minecraft-data": "^3.114.0",
-    "minecraft-protocol": "^1.67.0",
+    "minecraft-data": "file:vendor/minecraft-data-3.120.0.tgz",
+    "minecraft-protocol": "file:vendor/minecraft-protocol-1.68.0.tgz",
     "mojangson": "^2.0.4",
     "prismarine-biome": "^1.1.1",
     "prismarine-block": "^1.22.0",
     "prismarine-chat": "^1.7.1",
-    "prismarine-chunk": "^1.41.0",
+    "prismarine-chunk": "file:vendor/prismarine-chunk-1.41.0.tgz",
     "prismarine-entity": "^2.5.0",
-    "prismarine-item": "^1.17.0",
+    "prismarine-item": "file:vendor/prismarine-item-1.18.0.tgz",
     "prismarine-nbt": "^2.0.0",
-    "prismarine-physics": "^1.11.1",
+    "prismarine-physics": "file:vendor/prismarine-physics-1.11.1.tgz",
     "prismarine-recipe": "^1.5.0",
     "prismarine-registry": "^1.10.0",
-    "prismarine-windows": "^2.9.0",
+    "prismarine-windows": "file:vendor/prismarine-windows-2.10.0.tgz",
     "prismarine-world": "^3.6.0",
     "protodef": "^1.18.0",
     "typed-emitter": "^1.0.0",
@@ -51,5 +51,13 @@
     "standard": "^17.0.0",
     "standard-markdown": "^7.1.0",
     "typescript": "^5.4.5"
+  },
+  "overrides": {
+    "minecraft-data": "$minecraft-data",
+    "minecraft-protocol": "$minecraft-protocol",
+    "prismarine-chunk": "$prismarine-chunk",
+    "prismarine-item": "$prismarine-item",
+    "prismarine-physics": "$prismarine-physics",
+    "prismarine-windows": "$prismarine-windows"
   }
 }
