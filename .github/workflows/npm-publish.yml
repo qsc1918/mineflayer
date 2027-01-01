@@ -25,4 +25,4 @@ jobs:
     - name: Upgrade npm
       run: npm install -g npm@latest
     - name: Publish to npm
-      run: npm publish
+      run: npm publish --loglevel verbose
