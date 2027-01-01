@@ -18,8 +18,14 @@ jobs:
       with:
         node-version: 24
         registry-url: 'https://registry.npmjs.org'
+    # Bundled dependencies (patched minecraft-data / prismarine-* packages) are
+    # collected from node_modules at pack time, so they must be installed first.
+    - name: Install dependencies
+      run: npm install
     - id: publish
       uses: JS-DevTools/npm-publish@v4
+      with:
+        token: ${{ secrets.NPM_TOKEN }}
     - name: Create Release
       if: ${{ steps.publish.outputs.type }}
       id: create_release

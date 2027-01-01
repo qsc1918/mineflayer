@@ -1,20 +1,23 @@
 {
   "name": "@qsc1918/mineflayer",
-  "version": "4.39.1",
+  "version": "4.39.2",
   "description": "create minecraft bots with a stable, high level API",
   "main": "index.js",
   "types": "index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "mocha_test": "mocha --reporter ./test/common/durationsReporter.js --exit",
     "test": "npm run mocha_test",
     "pretest": "npm run lint",
     "lint": "standard && standard-markdown",
     "fix": "standard --fix && standard-markdown --fix",
-    "prepublishOnly": "cp docs/README.md README.md"
+    "prepublishOnly": "node -e \"require('fs').copyFileSync('docs/README.md', 'README.md')\""
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/PrismarineJS/mineflayer.git"
+    "url": "git+https://github.com/qsc1918/mineflayer.git"
   },
   "engines": {
     "node": ">=22"
@@ -52,12 +55,25 @@
     "standard-markdown": "^7.1.0",
     "typescript": "^5.4.5"
   },
-  "overrides": {
-    "minecraft-data": "$minecraft-data",
-    "minecraft-protocol": "$minecraft-protocol",
-    "prismarine-chunk": "$prismarine-chunk",
-    "prismarine-item": "$prismarine-item",
-    "prismarine-physics": "$prismarine-physics",
-    "prismarine-windows": "$prismarine-windows"
-  }
+  "bundledDependencies": [
+    "minecraft-data",
+    "minecraft-protocol",
+    "mojangson",
+    "prismarine-biome",
+    "prismarine-block",
+    "prismarine-chat",
+    "prismarine-chunk",
+    "prismarine-entity",
+    "prismarine-item",
+    "prismarine-nbt",
+    "prismarine-physics",
+    "prismarine-recipe",
+    "prismarine-registry",
+    "prismarine-windows",
+    "prismarine-world",
+    "protodef",
+    "typed-emitter",
+    "uuid-1345",
+    "vec3"
+  ]
 }

@@ -1,3 +1,5 @@
 # shared with .gitignore
 # different than .gitignore
 test
+# local dependency tarballs; the patched packages are shipped via bundledDependencies
+vendor
