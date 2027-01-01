@@ -3,3 +3,6 @@
 test
 # local dependency tarballs; the patched packages are shipped via bundledDependencies
 vendor
+# downloaded Minecraft server jars / version manifests from local test runs
+server_jars
+versions
